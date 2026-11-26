@@ -7,6 +7,13 @@ const hsans = Heebo({ subsets: ['hebrew', 'latin'], variable: '--hsans', display
 export const metadata = {
   title: 'Viaggio — Trip Planner',
   description: 'Plan, map and carry your itinerary offline.',
+  icons: {
+    icon: [
+      { url: './icon-192.png', sizes: '192x192', type: 'image/png' },
+      { url: './icon-512.png', sizes: '512x512', type: 'image/png' },
+    ],
+    apple: './icon-192.png',
+  },
   appleWebApp: { capable: true, title: 'Viaggio', statusBarStyle: 'black-translucent' },
   formatDetection: { telephone: false },
 };
